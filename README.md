@@ -19,8 +19,6 @@ Date/Matematica: Pandas, NumPy
 
 API Tranzactionare: CCXT
 
-Indicatori: libraria ta
-
 Structura Proiectului
 download_date.py - Preia datele istorice de piata.
 
